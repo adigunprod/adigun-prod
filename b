@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ADIGUN PROD — Production audiovisuelle</title>
 <meta name="description" content="ADIGUN PROD — Animateur, Cadreur, Monteur. Production audiovisuelle à Abidjan.">
+<meta name="google-site-verification" content="2Yaa3Kw9YADSDyJs9K-bXk_4UYLb7Erm_2w20zeE55A" />
 <style>
 :root{--gold:#d7a53a;--gold2:#f4d27a;--black:#070707;--panel:#111;--white:#f7f5ef;--muted:#b8b5ad}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--white);font-family:Inter,Arial,sans-serif}
